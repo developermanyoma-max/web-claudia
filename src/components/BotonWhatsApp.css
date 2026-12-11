@@ -1,0 +1,115 @@
+.boton-whatsapp {
+  position: fixed;
+  z-index: 59;
+  right: 0.85rem;
+  bottom: calc(0.85rem + 48px + 0.7rem);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(18, 140, 126, 0.32);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.boton-whatsapp::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  animation: boton-whatsapp-pulse 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
+.boton-whatsapp__icon {
+  width: 1.55rem;
+  height: 1.55rem;
+}
+
+.boton-whatsapp__tip {
+  position: absolute;
+  right: calc(100% + 0.65rem);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: #128c7e;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.boton-whatsapp:focus-visible {
+  outline: 2px solid #075e54;
+  outline-offset: 3px;
+}
+
+.boton-whatsapp:focus-visible .boton-whatsapp__tip {
+  opacity: 1;
+}
+
+@media (max-width: 719px) {
+  .boton-whatsapp__tip {
+    display: none;
+  }
+}
+
+@media (min-width: 720px) {
+  .boton-whatsapp {
+    z-index: 61;
+    right: calc(0.85rem + 182px + 0.75rem);
+    bottom: 0.85rem;
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  .boton-whatsapp__icon {
+    width: 1.7rem;
+    height: 1.7rem;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .boton-whatsapp:hover {
+    background: #1ebe5b;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 14px 28px rgba(18, 140, 126, 0.4);
+  }
+
+  .boton-whatsapp:hover .boton-whatsapp__tip,
+  .boton-whatsapp:focus-visible .boton-whatsapp__tip {
+    opacity: 1;
+  }
+}
+
+@keyframes boton-whatsapp-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.42);
+  }
+
+  70% {
+    box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@media print {
+  .boton-whatsapp {
+    display: none !important;
+  }
+}

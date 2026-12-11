@@ -914,6 +914,12 @@ section[tabindex="-1"]:focus-visible {
   border-top: 1px solid var(--line);
 }
 
+@media (max-width: 719px) {
+  .site-footer {
+    padding-bottom: 11rem;
+  }
+}
+
 .site-footer__grid {
   display: grid;
   gap: 1.2rem;

@@ -1,3 +1,4 @@
+import BotonWhatsApp from './components/BotonWhatsApp.jsx'
 import ChatWidget from './components/ChatWidget.jsx'
 import Contact from './components/Contact.jsx'
 import Education from './components/Education.jsx'
@@ -25,6 +26,7 @@ export default function App() {
       </main>
       <Footer />
       <ChatWidget />
+      <BotonWhatsApp />
     </>
   )
 }
