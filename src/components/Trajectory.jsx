@@ -59,7 +59,7 @@ export default function Trajectory() {
           <p className="eyebrow">Trayectoria</p>
           <h2 id="trayectoria-titulo">Experiencia en firma y en el sector público</h2>
           <p className="lede">
-            La carrera en Alfredo López y Cía. y el cargo en la Policía Nacional se presentan por separado.
+            Trayectoria profesional desarrollada en organizaciones del sector privado y entidades del sector público. Experiencia en auditoría financiera, control interno, revisoría fiscal y cumplimiento normativo.
           </p>
         </Reveal>
 
