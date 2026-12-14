@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Claudia Mariela Manyoma Murillo',
   brand: 'Claudia Manyoma',
-  role: 'Contadora Pública / Auditora Senior',
+  role: 'Auditora Financiera y Contable',
   identity:
     'Contadora Pública y Especialista en Revisoría Fiscal',
 }
@@ -22,14 +22,14 @@ export const nav = [
 ]
 
 export const hero = {
-  eyebrow: 'Contadora pública · Auditora senior',
+  eyebrow: 'Auditora financiera y contable',
   title: 'Asesoría integral en auditoría, control interno y cumplimiento normativo',
   lede:
-    'Contadora Pública y Especialista en Revisoría Fiscal, con más de 15 años liderando procesos financieros, auditoría y control interno. Acompañamiento a la alta dirección con información financiera bajo NIIF y encargos alineados a las Normas Internacionales de Auditoría.',
+    'Contadora Pública y Especialista en Revisoría Fiscal, con más de 12 años liderando procesos financieros, auditoría y control interno. Acompañamiento a la alta dirección con información financiera bajo NIIF y encargos alineados a las Normas Internacionales de Auditoría.',
   primary: { href: '#soluciones', label: 'Conoce nuestro enfoque' },
   secondary: { href: '#contacto', label: 'Solicitar asesoría' },
   facts: [
-    'Más de 15 años de experiencia',
+    'Más de 12 años de experiencia',
     'Sector público y privado',
     'NIA y NIIF',
   ],
@@ -82,16 +82,16 @@ export const profileCopy = {
   quote:
     'Trayectoria en dirección de equipos, gestión de riesgos y generación de valor para la alta gerencia.',
   paragraphs: [
-    'Más de 15 años de experiencia liderando procesos financieros, auditoría y control interno.',
+    'Más de 12 años de experiencia en auditoría financiera, auditoría contable, control interno y revisoría fiscal.',
     'Cuenta con experiencia en toma de decisiones estratégicas, optimización de recursos, cumplimiento normativo y fortalecimiento de la información financiera bajo NIIF.',
-    'En la actualidad es Supervisor Senior de Auditoría en Alfredo López y Cía. y Analista Contable en la Policía Nacional.',
+    'Ha coordinado encargos de auditoría, supervisado equipos de trabajo y elaborado informes para la dirección, con responsabilidad sobre la calidad del trabajo, la evaluación de controles y el cumplimiento normativo.',
   ],
 }
 
 export const firmRoles = [
   {
     id: 'supervisor',
-    period: '2025 – Actualidad',
+    period: '2025 – 2026',
     role: 'Supervisor Senior de Auditoría',
     org: 'Alfredo López y Cía.',
     current: true,
@@ -187,11 +187,11 @@ export const firmRoles = [
 
 export const publicRole = {
   id: 'policia',
-  period: '2009 – Actualidad',
+  period: '2009 – 2014',
   role: 'Analista Contable',
   org: 'Policía Nacional',
-  current: true,
-  note: 'Cargo vigente en paralelo a la trayectoria en la firma de auditoría.',
+  current: false,
+  note: 'Cargo desempeñado en el sector público hasta 2014.',
   items: [
     'Gestión de información financiera.',
     'Apoyo en estados financieros.',
@@ -247,7 +247,7 @@ export const faqs = [
     id: 'faq-perfil',
     question: '¿Cuál es el perfil profesional?',
     answer:
-      'Claudia Mariela Manyoma Murillo es Contadora Pública y Especialista en Revisoría Fiscal, con más de 15 años en auditoría, control interno e información financiera bajo NIIF. Hoy es Supervisor Senior de Auditoría en Alfredo López y Cía.',
+      'Claudia Mariela Manyoma Murillo es Contadora Pública y Especialista en Revisoría Fiscal, con más de 12 años de experiencia en auditoría financiera, auditoría contable, control interno y revisoría fiscal.',
   },
   {
     id: 'faq-servicios',
